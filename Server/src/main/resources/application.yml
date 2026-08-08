@@ -1,0 +1,9 @@
+server:
+  port: ${PORT:8080}
+  tomcat:
+    websocket:
+      # SDP/ICE payloads are small; caps prevent memory abuse
+      max-text-message-size: 64KB
+      max-binary-message-size: 64KB
+      # zombie-safety net for crashed clients; keep long enough to wait for a peer
+      max-session-idle-timeout: 300s
