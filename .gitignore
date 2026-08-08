@@ -80,6 +80,8 @@ Desktop.ini
 .agents/
 **/.agents/
 
+**/skills-lock.json
+
 # -------------------------
 # Logs / temporary files
 # -------------------------
