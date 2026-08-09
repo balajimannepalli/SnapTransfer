@@ -7,3 +7,4 @@ server:
       max-binary-message-size: 64KB
       # zombie-safety net for crashed clients; keep long enough to wait for a peer
       max-session-idle-timeout: 300s
+  address: 0.0.0.0
